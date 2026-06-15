@@ -1,3 +1,13 @@
-git status ---> for git cuurent statue (how many commits and uncomits commands)
+1.git status ---> for git cuurent statue (how many commits and uncomits commands)
 
-git log 
+2.git log  ----> it give all info og commits made yet with author name , date and commit id , and commit message
+
+3.git add ---> [[STAGING PROCESS]]to add new state of file (but not mean it commit)
+
+4.git commit -m "message" ----> [[COMMIT PROCESS]]commit command with message
+
+5.git commit -a -m "message" ----> [[STAGING + COMMIT PROCESS]]commit command with message
+
+6.git diff -----> it track all (exact what change) of file due to commit
+
+7.git diff --staged -----> it track all (exact what change) of file in staging process
