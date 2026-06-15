@@ -1,0 +1,3 @@
+git status ---> for git cuurent statue (how many commits and uncomits commands)
+
+git log 
