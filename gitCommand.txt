@@ -11,3 +11,12 @@
 6.git diff -----> it track all (exact what change) of file due to commit
 
 7.git diff --staged -----> it track all (exact what change) of file in staging process
+
+8.git rm --cached creditionals.txt ---> to remove file from local machine cache
+
+9.git commit -m "remove the creditional.txt" --> for file commits
+
+10. git push origin main---> to add to remote repository
+
+11.git clone "repo link" ---->to clone any user repo
+
